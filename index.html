@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofoliul Meu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="language-selector">
+            <button onclick="setLanguage('ro')">RO</button>
+            <button onclick="setLanguage('es')">ES</button>
+            <button onclick="setLanguage('en')">EN</button>
+        </div>
+
+        <h1 id="hero-title">Web Design Modern</h1>
+        <p id="hero-text">Creez site-uri moderne pentru afaceri</p>
+        <a href="#categorii" class="btn" id="hero-btn">Vezi Șabloane</a>
+    </header>
+
+    <section id="categorii">
+        <div class="categorii-container">
+
+            <h2 id="templates-title">Șabloane Disponibile</h2>
+
+            <div class="cards">
+
+                <!-- CARD 1 -->
+                <div class="card">
+                    <img src="images/restaurant.jpg" alt="Restaurant Carpe Diem">
+                    <h3 id="card1-title">Restaurant Carpe Diem</h3>
+                    <p id="card1-text">Model modern pentru restaurante.</p>
+                    <a href="restaurant-carpediem.html" class="btn-card" id="card1-btn">Vezi Model</a>
+                </div>
+
+                <!-- CARD 2 -->
+                <div class="card">
+                    <img src="images/magazin.jpg" alt="Magazin Online">
+                    <h3 id="card2-title">Magazin Online</h3>
+                    <p id="card2-text">Model pentru magazine de vânzări.</p>
+                    <a href="magazin.html" class="btn-card" id="card2-btn">Vezi Model</a>
+                </div>
+
+                <!-- CARD 3 -->
+                <div class="card">
+                    <img src="images/landing.jpg" alt="Service Auto">
+                    <h3 id="card3-title">Service Auto</h3>
+                    <p id="card3-text">Perfect pentru promovare servicii.</p>
+                    <a href="service-auto.html" class="btn-card" id="card3-btn">Vezi Model</a>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

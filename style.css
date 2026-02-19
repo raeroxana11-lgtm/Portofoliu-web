@@ -1,0 +1,220 @@
+/* RESET BASIC */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+/* HEADER */
+header {
+    position: relative;
+    height: 60vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("https://img.freepik.com/free-photo/beautiful-abstract-background-with-fabric-texture_24972-2391.jpg?t=st=1771283173~exp=1771286773~hmac=581bd32898b5c6bb0b5f41682cf3bbcf80234e045ee328a5e4dfa5bce91cc7cf&w=1060") center/cover no-repeat;
+    background-attachment: fixed;
+
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    padding: 20px;
+}
+
+/* HEADER TEXT */
+header h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.6);
+}
+
+header p {
+    font-size: 18px;
+    max-width: 700px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* LANGUAGE SELECTOR */
+.language-selector {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+    display: flex;
+    gap: 10px;
+
+    z-index: 1000;
+}
+
+.language-selector button {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    padding: 8px 14px;
+    border-radius: 10px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    backdrop-filter: blur(10px);
+}
+
+.language-selector button:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: scale(1.05);
+}
+
+/* SECTIUNE SABLOANE / CATEGORII */
+#categorii {
+    padding: 70px 20px;
+    text-align: center;
+
+    background: 
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("https://img.freepik.com/free-vector/rectangle-gold-frame-abstract-liquid-background-vector_53876-108923.jpg?t=st=1771281508~exp=1771285108~hmac=e51598f1c48721e6e6c6f90620254b1ac30f687b04bf4a9a457241518329a0e2") center/cover no-repeat;
+
+    background-attachment: fixed;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+}
+
+/* CONTAINER CENTRAL */
+.categorii-container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* GRID CARDURI */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-items: center;
+    margin-top: 30px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+
+    width: 100%;
+    max-width: 320px;
+
+    border-radius: 18px;
+    padding: 20px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    overflow: hidden;
+
+    transition: 0.35s ease;
+    position: relative;
+
+    color: white;
+}
+
+/* CARD IMAGE */
+.cards img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 15px;
+}
+
+/* CARD TEXT */
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 15px;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+/* HOVER EFFECT */
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+/* Buton principal */
+.btn {
+    background: #ffcc00;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #ffd633;
+    transform: scale(1.05);
+}
+
+/* Buton din card */
+.btn-card {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background: rgba(255,255,255,0.25);
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-card:hover {
+    background: rgba(255,255,255,0.4);
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE FIX (MOBILE) */
+@media (max-width: 768px) {
+    header {
+        height: auto;
+        padding: 50px 20px;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+    header,
+    #categorii {
+        background-attachment: scroll;
+    }
+
+    .language-selector {
+        top: 15px;
+        right: 15px;
+    }
+}
